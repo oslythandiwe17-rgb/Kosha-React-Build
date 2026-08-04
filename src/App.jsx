@@ -1,5 +1,5 @@
 import React, {useMemo, useState} from 'react';
-import { Menu, X, MessageCircle, Phone, ArrowRight, Sparkles, ShieldCheck, CalendarDays, CheckCircle2, MapPin, Mail, Facebook, Instagram, Linkedin, Download, Home, Building2, Sofa, Shirt, Car, PackageCheck } from 'lucide-react';
+import { Menu, X, MessageCircle, Phone, ArrowRight, Sparkles, ShieldCheck, CalendarDays, CheckCircle2, MapPin, Mail,Download, Home, Building2, Sofa, Shirt, Car, PackageCheck } from 'lucide-react';
 
 const WA='264852959595';
 const whatsapp=(msg)=>window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');
@@ -75,7 +75,7 @@ function App(){
    <section className="section"><div className="container cta"><div><span>Ready when you are</span><h2>Tell Kosha what you need.</h2><p>Get a quick estimate or speak directly to the team on WhatsApp.</p></div><div><button className="btn primary" onClick={()=>navTo('quote')}>Build estimate</button><button className="btn secondary" onClick={()=>whatsapp("Hi Kosha! I'd like to know more about your services.")}>Chat on WhatsApp</button></div></div></section>
   </main>
 
-  <footer id="contact"><div className="container footer-grid"><div><img src="/kosha-logo.jpg" alt="Kosha Services"/><p>Professional home and business support designed around better experiences.</p></div><div><h4>Quick links</h4>{['services','quote','plans','about'].map(x=><button key={x} onClick={()=>navTo(x)}>{x[0].toUpperCase()+x.slice(1)}</button>)}</div><div><h4>Contact</h4><p><MapPin size={17}/> Windhoek, Namibia</p><p><Phone size={17}/> +264 85 295 9595</p><p><Mail size={17}/> Contact via Kosha Services</p></div><div><h4>Follow Kosha</h4><div className="socials"><a href="#" aria-label="Facebook"><Facebook/></a><a href="#" aria-label="Instagram"><Instagram/></a><a href="#" aria-label="LinkedIn"><Linkedin/></a></div></div></div><div className="footer-bottom">© 2026 Kosha Services · Better Experiences.</div></footer>
+  <footer id="contact"><div className="container footer-grid"><div><img src="/kosha-logo.jpg" alt="Kosha Services"/><p>Professional home and business support designed around better experiences.</p></div><div><h4>Quick links</h4>{['services','quote','plans','about'].map(x=><button key={x} onClick={()=>navTo(x)}>{x[0].toUpperCase()+x.slice(1)}</button>)}</div><div><h4>Contact</h4><p><MapPin size={17}/> Windhoek, Namibia</p><p><Phone size={17}/> +264 85 295 9595</p><p><Mail size={17}/> Contact via Kosha Services</p></div><div><h4>Follow Kosha</h4><div className="socials"><a href="#" aria-label="Facebook"><span aria-hidden="true">f</span></a><a href="#" aria-label="Instagram"><span aria-hidden="true">IG</span></a><a href="#" aria-label="LinkedIn"><span aria-hidden="true">in</span></a></div></div></div><div className="footer-bottom">© 2026 Kosha Services · Better Experiences.</div></footer>
   <button className="floating-wa" onClick={()=>whatsapp("Hi Kosha! I'd like to make an enquiry.")} aria-label="WhatsApp Kosha"><MessageCircle/></button>
  </div>
 }

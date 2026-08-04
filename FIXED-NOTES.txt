@@ -1,0 +1,13 @@
+Kosha React Complete - fixed handover
+
+Fix applied:
+- Removed unsupported Instagram and LinkedIn icon component references that caused the blank page.
+- Social buttons now use text marks (IG and in), so no missing lucide-react exports are required.
+
+Run:
+1. npm install
+2. npm run dev
+
+Production build:
+1. npm run build
+2. Upload the contents of dist/ to Hostinger public_html.
