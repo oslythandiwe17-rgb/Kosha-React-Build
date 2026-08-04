@@ -1,0 +1,26 @@
+:root { font-family: Inter, "Segoe UI", system-ui, sans-serif; color: #1a202c; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #f0f4f8; }
+button, input, select, textarea { font: inherit; }
+.kosha-project-switcher {
+  position: sticky; top: 0; z-index: 10000; min-height: 54px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 8px 18px; background: #0d1b4b; color: #fff;
+  box-shadow: 0 4px 18px rgba(13, 27, 75, .2);
+}
+.kosha-project-switcher > strong { font-size: 17px; letter-spacing: .02em; }
+.kosha-project-switcher > div { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; justify-content: flex-end; }
+.kosha-project-switcher button, .kosha-project-switcher a {
+  border: 1px solid rgba(255,255,255,.25); border-radius: 999px; padding: 7px 12px;
+  background: transparent; color: rgba(255,255,255,.8); text-decoration: none;
+  cursor: pointer; font-size: 12px; font-weight: 700;
+}
+.kosha-project-switcher button:hover, .kosha-project-switcher a:hover,
+.kosha-project-switcher button.active { background: #4fc3f7; border-color: #4fc3f7; color: #0d1b4b; }
+.kosha-project-content { min-height: calc(100vh - 54px); }
+@media (max-width: 650px) {
+  .kosha-project-switcher { align-items: flex-start; flex-direction: column; padding: 9px 12px; }
+  .kosha-project-switcher > div { justify-content: flex-start; }
+  .kosha-project-switcher button, .kosha-project-switcher a { padding: 6px 9px; font-size: 11px; }
+}
